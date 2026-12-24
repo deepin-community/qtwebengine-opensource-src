@@ -1,3 +1,10 @@
+qtwebengine-opensource-src (5.15.15+dfsg-3deepin5) unstable; urgency=medium
+
+  * Sort the list of mocables so that the generated build files, and the
+    resulting libraries, are reproducible.
+
+ -- Tianyu Chen <sweetyfish@deepin.org>  Thu, 24 Dec 2026 15:43:37 +0800
+
 qtwebengine-opensource-src (5.15.15+dfsg-3deepin4) unstable; urgency=medium
 
   * Fix the build with Python 3.12, the removed imp module broke the
