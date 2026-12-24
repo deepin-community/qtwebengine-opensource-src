@@ -30,3 +30,4 @@ icu74.patch
 
 # add the buildflags dependency content/public/browser is missing
 content-spellcheck-buildflags.patch
+reproducible-moc-order.patch
